@@ -1,0 +1,16 @@
+{
+  "hospital_id": "202404010001",
+  "patient_id": "1",
+  "name": "测试患者",
+  "gender": "男",
+  "age": "35",
+  "birthday": "1989-01-01",
+  "phone": "13800138000",
+  "Hypertension": "无",
+  "Diabetes": "无",
+  "leftVision": "未询问",
+  "rightVision": "未询问",
+  "medicalHistory": "否",
+  "Left": "",
+  "right": ""
+}
